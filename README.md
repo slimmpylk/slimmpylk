@@ -50,7 +50,7 @@ Temperature and humidity station with a Bluetooth-capable microcontroller, taken
 
 - **[RobotFramework-Nrf5340](https://github.com/slimmpylk/RobotFramework-Nrf5340)**: Zephyr firmware for the nRF5340, tested on the real board over UART with Robot Framework, plus GoogleTest unit tests for the parsers.
 - **[ugreen-mouse-fix](https://github.com/slimmpylk/ugreen-mouse-fix)**: a Linux daemon that makes a wireless mouse's broken side buttons work, written after decoding its raw HID data.
-- **GPS tracker for my dog**: LilyGO T-A7670E firmware, designed to report to a Traccar server. The repository is private, but I'm happy to walk you through it.
+- **[GPS tracker for my dog](https://github.com/slimmpylk/hati-tracker-firmware)**: LilyGO T-A7670E firmware, designed to report to a Traccar server.
 
 ## Tools I use
 
