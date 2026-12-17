@@ -1,6 +1,6 @@
 <p><img src="assets/banner.svg" width="100%" alt="Samuli Pylkkönen, RF and embedded systems engineer. Software-defined radio, firmware and PCB design. Finland, open to relocation."></p>
 
-I'm an electronics and radio engineer (B.Eng., Oulu University of Applied Sciences, 2026) working where radio, firmware and hardware meet. I have worked professionally with software-defined radios, RF measurements and test automation in a defence-sector environment. In my own time I design a sports watch from the component level up.
+I'm an electronics and radio engineer, working where radio, firmware and hardware meet. I have worked professionally with software-defined radios, RF measurements and test automation in a defence-sector environment. In my own time I design a sports watch from the component level up.
 
 **I'm looking for a role in RF engineering, signal processing or embedded systems,** in Finland or abroad.
 
